@@ -29,5 +29,3 @@
 * Smart Waste Management
 * CAD Design Issue Detection
 * Rice Disease Detection
-* Employee Salary Prediction
-* Currency Converter
