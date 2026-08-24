@@ -1,4 +1,4 @@
-# Hi, I'm Jyoti 👋
+# Hi, I'm Jyoti
 
 🎓 B.Tech Student
 
@@ -28,4 +28,5 @@
 
 * Smart Waste Management
 * CAD Design Issue Detection
-* Rice Disease Detection
+* HarvestFlow AI
+* IndusBrain
